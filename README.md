@@ -16,7 +16,7 @@ This repository contains:
 
 ## Visual reference
 
-![Stellar contract deployment screenshot](docs/contract-screenshot.png)
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/6f20c104-3604-48ff-9da3-6f029a2e1701" />
 
 > If the image is not yet in this repo, place the screenshot file at `docs/contract-screenshot.png`.
 
